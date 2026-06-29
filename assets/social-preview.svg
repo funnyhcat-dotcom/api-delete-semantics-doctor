@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-delete-semantics-doctor</title>
+  <desc id="desc">CLI checker for API delete semantics documentation quality</desc>
+  <rect width="1200" height="630" fill="#1f2937"/>
+  <circle cx="1040" cy="120" r="210" fill="#ef4444" opacity="0.24"/>
+  <circle cx="145" cy="520" r="230" fill="#60a5fa" opacity="0.18"/>
+  <text x="80" y="170" fill="#fca5a5" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="270" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">api-delete-semantics-doctor</text>
+  <text x="84" y="350" fill="#e5e7eb" font-family="Arial, Helvetica, sans-serif" font-size="34">Audit soft delete, hard delete, idempotency, restore, and 409 docs</text>
+  <rect x="80" y="420" width="965" height="86" rx="18" fill="#111827" stroke="#4b5563"/>
+  <text x="116" y="474" fill="#93c5fd" font-family="Menlo, Consolas, monospace" font-size="30">npx api-delete-semantics-doctor docs/delete.md</text>
+</svg>
